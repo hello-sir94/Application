@@ -1,2 +1,4 @@
-# update Application Developer B
+update Application Developer B
+Update  Application adding developer A story
+
 
